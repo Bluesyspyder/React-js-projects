@@ -1,0 +1,30 @@
+[data-theme='light'] {
+  --bg-color:white;
+  --text-color:black;
+
+  --button-bg:black;
+  --button-text:white;
+}
+
+[data-theme='dark']{
+  --bg-color:black;
+  --text-color:white;
+
+  --button-bg:white;
+  --button-text:black;
+}
+
+[data-theme]{
+  background-color: var(--bg-color);
+  color:var(--text-color);
+}
+
+[data-theme] button{
+  background-color: var(--button-bg);
+  color: var(--button-text);
+  border: 3px solid var(--button-text);
+}
+
+/* *{
+  transition: 0.5s;
+} */
